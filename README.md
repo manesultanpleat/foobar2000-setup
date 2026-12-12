@@ -24,6 +24,7 @@
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
+
 ## What you can use it for
 
 - Core foobar2000 features on Windows desktop
